@@ -1,0 +1,1 @@
+streamlit run crm_dashboard.py
